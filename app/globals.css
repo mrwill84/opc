@@ -7,6 +7,9 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
+  --font-body: ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono-readable: ui-monospace, "Courier New", monospace;
+  --font-pixel: ui-monospace, monospace;
   --background: oklch(0.99 0 0);
   --foreground: oklch(0.20 0 0);
   --card: oklch(0.98 0 0);

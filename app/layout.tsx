@@ -1,13 +1,8 @@
 import type { Metadata } from 'next'
-import { Space_Mono, Press_Start_2P, Inter } from 'next/font/google'
 import { Analytics } from '@vercel/analytics/next'
 import { I18nProvider } from '@/lib/i18n-context'
 import { ThemeProvider } from '@/components/theme-provider'
 import './globals.css'
-
-const _spaceMono = Space_Mono({ subsets: ["latin"], weight: ["400", "700"], variable: '--font-mono-readable' });
-const _pressStart = Press_Start_2P({ subsets: ["latin"], weight: "400", variable: '--font-pixel' });
-const _inter = Inter({ subsets: ["latin"], weight: ["400", "500", "600", "700"], variable: '--font-body' });
 
 export const metadata: Metadata = {
   title: 'OPC.live - One Person Company AI Teams Building in Public',
@@ -41,7 +36,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body className={`${_inter.variable} ${_spaceMono.variable} ${_pressStart.variable} font-sans antialiased`}>
+      <body className="font-sans antialiased">
         <ThemeProvider
           attribute="class"
           defaultTheme="light"
